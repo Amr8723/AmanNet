@@ -1,0 +1,11 @@
+{
+	"brands":[
+		{"name":"vodafone","domains":["vodafone.com","vodafone.com.eg"]},
+		{"name":"we","domains":["te.eg"]},
+		{"name":"orange","domains":["orange.com","orange.eg"]},
+		{"name":"banque misr","domains":["banquemisr.com"]},
+		{"name":"instapay","domains":["instapay.eg"]},
+		{"name":"fawry","domains":["fawry.com"]}
+	],
+	"keywords":["login","verify","bank","otp","gift","update","support","secure","wallet","shipment"]
+}
